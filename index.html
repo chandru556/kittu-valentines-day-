@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Valentine's Day Kituuuu ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Starry Night Background -->
+<div class="stars"></div>
+
+<div class="container">
+
+    <h1 class="title">Happy Valentine's Day</h1>
+    <h2 class="name">My Beautiful Kituuuu ❤️</h2>
+
+    <!-- Love letters placeholder -->
+    <p class="love-text" id="loveText"></p>
+
+    <div class="slideshow">
+        <img src="1.jpeg" class="slide">
+        <img src="2.jpeg" class="slide">
+        <img src="3.jpeg" class="slide">
+        <img src="4.jpeg" class="slide">
+        <img src="5.jpeg" class="slide">
+        <img src="6.jpeg" class="slide">
+    </div>
+
+    <button onclick="showSurprise()">Open My Heart 💖</button>
+
+    <div id="surprise">
+        You are my happiness, my peace, my forever.  
+        <br><br>
+        Happy Valentine's Day, Kituuuu ❤️  
+        I love you endlessly.
+    </div>
+
+    <button class="music-btn" onclick="toggleMusic()">🎵 Play / Pause Music</button>
+
+    <!-- Extra Surprise Section (hidden by default) -->
+<div id="extraSurprise" style="display:none; text-align:center; padding:50px; 
+     background: linear-gradient(135deg, #ff9a9e, #fad0c4); color:#900c3f; 
+     border-radius:20px; margin-top:50px;">
+    <h2>💌 A Special Love Letter for Kituuuu 💌</h2>
+    <p id="bigLoveLetter" style="font-size:18px; line-height:1.6; max-width:700px; margin:auto;"></p>
+    <button onclick="closeExtra()" class="bottom-btn" style="margin-top:30px;">← Back to Top</button>
+</div>
+<button onclick="showExtra()" class="bottom-btn">🎇 Extra Surprise!</button>
+
+<!-- Background Music -->
+<audio id="bgMusic" autoplay loop>
+    <source src="Munjane Manjalli _ Audio Song _ Just Maath Maathali _ Kiccha Sudeep _ Ramya _ Raghu Dixit _ [xNR4FAEGxV4].mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+
